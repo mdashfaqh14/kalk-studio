@@ -2,9 +2,9 @@
 
 <p align="center">A premium studio website in the <b>Brutalist Raw</b> direction, generated with <a href="https://github.com/mdashfaqh14/site-director">Site Director</a>.<br/>KALK is a fictional studio; every project, client and poster on the site is invented.</p>
 
-<p align="center"><img src="assets/kalk.gif" alt="KALK Studio: a wall of posters being thrown around a yellow grid board" width="100%"></p>
+<p align="center"><a href="https://mdashfaqh14.github.io/kalk-studio/"><img src="assets/kalk.gif" alt="KALK Studio: a wall of posters being thrown around a yellow grid board" width="100%"></a></p>
 
-<p align="center"><a href="assets/kalk-tour.mp4">Full 38s tour (MP4)</a></p>
+<p align="center"><a href="https://mdashfaqh14.github.io/kalk-studio/"><b>Live site</b></a> · <a href="assets/kalk-tour.mp4">Full 38s tour (MP4)</a></p>
 
 ## What's inside
 

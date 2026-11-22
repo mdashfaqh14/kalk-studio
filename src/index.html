@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>KALK Studio · Identity, type and motion, Rotterdam</title>
+<meta name="description" content="KALK is an independent studio for identity, type and motion. Nine people, one risograph, no templates." />
+<meta name="theme-color" content="#0B0B0B" />
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<a class="skip" href="#wall">Skip to content</a>
+
+<header class="bar" aria-label="Studio status">
+  <a class="bar__cell bar__logo" href="#top">KALK<sup>®</sup></a>
+  <span class="bar__cell bar__hide-s">Identity / Type / Motion</span>
+  <span class="bar__cell bar__hide-s">Rotterdam <time id="clock">--:--:--</time></span>
+  <span class="bar__cell"><i class="blink" aria-hidden="true"></i>Booking Q2 2027</span>
+  <nav class="bar__nav" aria-label="Main">
+    <a href="#wall">Wall</a><a href="#index">Index</a><a href="#services">Services</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <h1 class="mark" aria-label="KALK">
+      <span class="mark__inner" aria-hidden="true"><span>K</span><span>A</span><span>L</span><span>K</span></span>
+    </h1>
+    <div class="hero__row">
+      <p class="cell cell--lead">(01) Independent studio for identity, type and motion. Nine people, one risograph, no templates.</p>
+      <p class="cell cell--mono" id="coords" aria-hidden="true">X 0000 / Y 0000</p>
+      <a class="cell cell--mono cell--link" href="#wall">The Wall ↓</a>
+    </div>
+  </section>
+
+  <section class="wall" id="wall" aria-labelledby="wall-title">
+    <div class="wall__head">
+      <h2 id="wall-title" class="cell">(02) The Wall</h2>
+      <p class="cell cell--mono wall__how"><span class="only-fine">Grab a poster. Throw it. Click to open.</span><span class="only-coarse">Tap a poster to open it.</span></p>
+      <p class="cell cell--mono" aria-live="polite">Moves <b id="moves">000</b></p>
+    </div>
+    <div class="board" id="board"></div>
+  </section>
+
+  <section class="index" id="index" aria-labelledby="index-title">
+    <div class="sec-head">
+      <h2 id="index-title" class="sec-title">Index</h2>
+      <p class="cell--mono">(03) 12 projects, 2022–2026</p>
+    </div>
+    <div class="table" role="table" aria-label="Projects">
+      <div class="row row--head" role="row">
+        <span role="columnheader">No.</span><span role="columnheader">Project</span><span role="columnheader" class="hide-s">Client</span><span role="columnheader" class="hide-s">Discipline</span><span role="columnheader">Year</span>
+      </div>
+      <div id="rows" data-hover-preview></div>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="services-title">
+    <div class="sec-head">
+      <h2 id="services-title" class="sec-title">What we make</h2>
+      <p class="cell--mono">(04) Four things, done properly</p>
+    </div>
+    <ol class="svc">
+      <li><span class="svc__no">A</span><h3>Identity systems</h3><p>Names, marks and the rules that keep them alive after we leave.</p><span class="svc__time">8–14 wks</span></li>
+      <li><span class="svc__no">B</span><h3>Type design</h3><p>Custom and retail typefaces, drawn from first sketch to final kerning pair.</p><span class="svc__time">10–30 wks</span></li>
+      <li><span class="svc__no">C</span><h3>Motion &amp; titles</h3><p>Idents, title sequences and the small animations that make a brand move like itself.</p><span class="svc__time">4–10 wks</span></li>
+      <li><span class="svc__no">D</span><h3>Print &amp; editorial</h3><p>Books, posters and annual reports, printed in-house on our risograph when we can.</p><span class="svc__time">6–12 wks</span></li>
+    </ol>
+  </section>
+
+  <div class="band" data-marquee="26" aria-hidden="true">
+    <span>Now booking Q2 2027 ✶ Identity ✶ Type ✶ Motion ✶ Print ✶&nbsp;</span>
+  </div>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <p class="cell--mono">(05) Got a brief? Tell us.</p>
+    <h2 id="contact-title" class="visually-hidden">Contact</h2>
+    <button class="email" id="email" type="button" data-email="hallo@kalk.studio">
+      <span class="email__text">hallo@kalk.studio</span>
+      <span class="email__state cell--mono" aria-live="polite">Click to copy</span>
+    </button>
+    <div class="contact__grid">
+      <p><b>Visit</b>Maashaven 0, unit 7<br />Rotterdam (by appointment)</p>
+      <p><b>Hours</b>Mon–Thu, 09:30–18:00<br />Fridays we print</p>
+      <p><b>Elsewhere</b>Newsletter, four times a year<br />Riso shop, sometimes</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>© KALK Studio 2026</span>
+  <span>A fictional studio. Built with Site Director.</span>
+  <a href="#top">Top ↑</a>
+</footer>
+
+<div class="panel" id="panel" role="dialog" aria-modal="true" aria-labelledby="panel-title" hidden>
+  <div class="panel__art"><img id="panel-img" alt="" /></div>
+  <div class="panel__info">
+    <div class="panel__top">
+      <span class="cell--mono" id="panel-no"></span>
+      <button class="panel__close" id="panel-close" type="button">Close [Esc]</button>
+    </div>
+    <h2 id="panel-title"></h2>
+    <dl class="panel__meta">
+      <div><dt>Client</dt><dd id="panel-client"></dd></div>
+      <div><dt>Discipline</dt><dd id="panel-disc"></dd></div>
+      <div><dt>Year</dt><dd id="panel-year"></dd></div>
+    </dl>
+    <p id="panel-text"></p>
+    <div class="panel__nav">
+      <button type="button" id="panel-prev">← Prev</button>
+      <button type="button" id="panel-next">Next →</button>
+    </div>
+  </div>
+</div>
+
+<div class="cross" aria-hidden="true"><i class="cross__h"></i><i class="cross__v"></i></div>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
